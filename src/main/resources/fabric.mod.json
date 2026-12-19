@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "searchlib",
+	"version": "${version}",
+	"name": "Search Lib",
+	"description": "Random shit Searchies uses",
+	"authors": [
+		"Searchies"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/searchlib/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.searchies.searchlib.SearchLib"
+		],
+		"client": [
+			"net.searchies.searchlib.SearchLibClient"
+		],
+		"fabric-datagen": [
+			"net.searchies.searchlib.SearchLibDataGenerator"
+		]
+	},
+	"mixins": [
+		"searchlib.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"accessWidener" : "searchlib.accesswidener"
+}
