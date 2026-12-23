@@ -9,15 +9,32 @@ public class ModKeyMappings {
     public static void init() {
 
     }
+
     private static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(
             SearchLib.id("category")
     );
 
     public static KeyMapping disableParticlesKey = KeyBindingHelper.registerKeyBinding(
         new KeyMapping(
-                "key.searchlib.disable_particles", // The translation key for the key mapping.
-                InputConstants.Type.KEYSYM, // The type of the keybinding.
-                InputConstants.KEY_J, // The keycode of the key.
-                CATEGORY // The category of the mapping.
+                "key.searchlib.disable_particles",
+                InputConstants.Type.KEYSYM,
+                InputConstants.KEY_J,
+                CATEGORY
+        ));
+
+    public static KeyMapping mutedMessageWarningKey = KeyBindingHelper.registerKeyBinding(
+        new KeyMapping(
+                "key.searchlib.muted_message_warning",
+                InputConstants.Type.KEYSYM,
+                InputConstants.KEY_MINUS,
+                CATEGORY
+        ));
+
+    public static KeyMapping mutedGlobalWarningKey = KeyBindingHelper.registerKeyBinding(
+        new KeyMapping(
+                "key.searchlib.muted_global_warning",
+                InputConstants.Type.KEYSYM,
+                InputConstants.KEY_EQUALS,
+                CATEGORY
         ));
 }

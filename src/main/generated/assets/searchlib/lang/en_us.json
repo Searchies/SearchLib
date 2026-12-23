@@ -1,4 +1,6 @@
 {
   "key.category.searchlib.category": "Search Lib",
-  "key.searchlib.disable_particles": "Disable Particles"
+  "key.searchlib.disable_particles": "Disable Particles",
+  "key.searchlib.muted_global_warning": "Show Global Chat warnings",
+  "key.searchlib.muted_message_warning": "Show Message warnings"
 }

@@ -15,5 +15,7 @@ public class ModLangProvider extends FabricLanguageProvider {
     public void generateTranslations(HolderLookup.Provider registryLookup, TranslationBuilder translationBuilder) {
         translationBuilder.add("key.category.searchlib.category", "Search Lib");
         translationBuilder.add("key.searchlib.disable_particles", "Disable Particles");
+        translationBuilder.add("key.searchlib.muted_message_warning", "Show Message warnings");
+        translationBuilder.add("key.searchlib.muted_global_warning", "Show Global Chat warnings");
     }
 }
